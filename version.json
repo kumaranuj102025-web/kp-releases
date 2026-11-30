@@ -1,5 +1,5 @@
 {
-    "version":  "0.2.60",
-    "downloadUrl":  "https://github.com/kumaranuj102025-web/kp-releases/releases/download/v0.2.60/KP.App_0.2.60.0_x64.msix",
-    "notes":  "KP v0.2.60 — Fix Floating Eyes/Mouth \u0026 Calibrate Relative FK Angles\n\n- Fixed RigFolderImportBuilder: eyes and mouth now animate with the head (previously skipped after role separation, causing eyes/mouth to freeze at frame 0)\n- Calibrated all preset poses (walk, run, wave, talk, jump, sit, bend) for true relative FK (lTotal = uTotal + lowRot)\n- Default omitted lower-limb bend angles to 0 (straight limb) instead of copying upper-limb angle\n- Updated AI poses_json schema documentation for relative joint bends"
+    "version":  "0.2.61",
+    "downloadUrl":  "https://github.com/kumaranuj102025-web/KP/releases/download/v0.2.61/KP.App_0.2.61.0_x64.msix",
+    "notes":  "KP v0.2.61 Phase 1"
 }
