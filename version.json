@@ -1,5 +1,5 @@
 {
-    "version":  "0.2.62",
-    "downloadUrl":  "https://github.com/kumaranuj102025-web/KP/releases/download/v0.2.62/KP.App_0.2.62.0_x64.msix",
-    "notes":  "KP v0.2.62 — Universal Hybrid 2-Bone IK/FK Engine + Bind-Pose Lock + Flip-X\n\n- Bind-Pose Lock (dom.addDataToDocument): canonical rest joints saved in .fla so repeated pose edits NEVER break limbs\n- Analytical 2-Bone IK Solver (kpSolveIK): stage-space hand/foot targeting \u0026 ground pinning\n- Horizontal Facing (flip_x): characters turn cleanly instead of sliding backwards\n- Procedural Shiver \u0026 Volume-Preserving Squash/Stretch + run/scared support"
+    "version":  "0.2.63",
+    "downloadUrl":  "https://github.com/kumaranuj102025-web/KP/releases/download/v0.2.63/KP.App_0.2.63.0_x64.msix",
+    "notes":  "KP v0.2.63 — Official Adobe Postcondition \u0026 Deterministic State-Delta Verification\n\n- RigFolderImportBuilder: editScene(0), unlock/select layer \u0026 frame 0 before addItemToDocument, verify placement Boolean + elements \u003e 0\n- Deterministic State-Delta Verification: rejects no-op JSFL calls with ZERO_STATE_DELTA instead of trusting selectAll/kpLog\n- EmptyAnimatedLayers structural check prevents false completion when a character part is missing (0el)"
 }
