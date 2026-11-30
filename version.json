@@ -1,5 +1,5 @@
 {
-    "version":  "0.2.63",
-    "downloadUrl":  "https://github.com/kumaranuj102025-web/KP/releases/download/v0.2.63/KP.App_0.2.63.0_x64.msix",
-    "notes":  "KP v0.2.63 — Official Adobe Postcondition \u0026 Deterministic State-Delta Verification\n\n- RigFolderImportBuilder: editScene(0), unlock/select layer \u0026 frame 0 before addItemToDocument, verify placement Boolean + elements \u003e 0\n- Deterministic State-Delta Verification: rejects no-op JSFL calls with ZERO_STATE_DELTA instead of trusting selectAll/kpLog\n- EmptyAnimatedLayers structural check prevents false completion when a character part is missing (0el)"
+    "version":  "0.2.64",
+    "downloadUrl":  "https://github.com/kumaranuj102025-web/KP/releases/download/v0.2.64/KP.App_0.2.64.0_x64.msix",
+    "notes":  "KP v0.2.64 — Fix Ghost Float, Eye Blink Alignment \u0026 Combined Forearm+Hand Role\n\n- Ghost \u0027float\u0027/\u0027hover\u0027 action now hovers smoothly instead of defaulting to \u0027walk\u0027\n- Eye blinks read Head\u0027s exact matrix at each frame (bf-1, bf, bf+2) so eyes never shake\n- Role classifier matches arm/leg before hand/foot so combined SVG parts like 08_arm_front_lower_and_hand animate properly"
 }
