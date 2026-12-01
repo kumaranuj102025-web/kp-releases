@@ -1,5 +1,5 @@
 {
-    "version": "0.2.68",
-    "downloadUrl": "https://github.com/kumaranuj102025-web/kp-releases/releases/download/v0.2.68/KP.App_0.2.68.0_x64.msix",
-    "notes": "KP v0.2.68 \u2014 Step 2A (Brain, Stability & Truth QA)\n\n- Dynamic Tool Routing: Domain-scoped tool declarations (Desktop vs Adobe Animate Studio) supporting English, Hinglish & Hindi Devanagari\n- Zero-Extra-Turn 3-Frame Auto-Filmstrip Visual QA: Silently exports & stitches [Start | Mid-Beat | End-Beat] rendered stage frames via WinRT + VerificationGate visual QA guard\n- Chunked Per-Part Rig Import + Atomic Rollback: Automatically batches heavy multi-part SVG rigs (3 parts/batch) so large rigs never time out, with full partial-layer rollback on failure\n- Repeat-Action Stagnation Loop Guard: Blocks identical no-change UI click loops at repeat #3"
+    "version": "0.2.69",
+    "downloadUrl": "https://github.com/kumaranuj102025-web/kp-releases/releases/download/v0.2.69/KP.App_0.2.69.0_x64.msix",
+    "notes": "KP v0.2.69 \u2014 Animated Prop/FX Engine, Camera-Safe Layers & Scene Protection\n\n- Universal Animated Prop & FX Engine (`animate_import_prop_pack`): Compiles `*_frame_1/2/3` packs (campfire, fire, smoke, props) into a looping Graphic Symbol grounded at realistic size ABOVE backgrounds\n- Camera-Safe Layer Helpers & Graphic-Symbol Backgrounds: Eliminates Animate 2022 modal hangs and empty BG layers when Camera is active\n- Official `tl.reorderLayer` (`bring_to_front`, `move_above_backgrounds`, `delete_empty_layers`) in `animate_edit_timeline`\n- Hard Scene-Preservation Guard: KP can NEVER wipe your existing scene with `animate_clear_stage` without explicit permission\n- Full 3-Frame Auto-Filmstrip Visual QA across all prop/BG/timeline/rig mutations"
 }
