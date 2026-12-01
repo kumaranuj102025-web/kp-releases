@@ -1,5 +1,5 @@
 {
-    "version":  "0.2.64",
-    "downloadUrl":  "https://github.com/kumaranuj102025-web/KP/releases/download/v0.2.64/KP.App_0.2.64.0_x64.msix",
-    "notes":  "KP v0.2.64 — Fix Ghost Float, Eye Blink Alignment \u0026 Combined Forearm+Hand Role\n\n- Ghost \u0027float\u0027/\u0027hover\u0027 action now hovers smoothly instead of defaulting to \u0027walk\u0027\n- Eye blinks read Head\u0027s exact matrix at each frame (bf-1, bf, bf+2) so eyes never shake\n- Role classifier matches arm/leg before hand/foot so combined SVG parts like 08_arm_front_lower_and_hand animate properly"
+    "version": "0.2.67",
+    "downloadUrl": "https://github.com/kumaranuj102025-web/kp-releases/releases/download/v0.2.67/KP.App_0.2.67.0_x64.msix",
+    "notes": "KP v0.2.67 \u2014 Step 1 Top-1% Animate 2022 Upgrade\n\n- Live EndState Continuity + Auto-Anchor: InspectDocument reports live last-frame position/dx/dy/flipX and PoseRig auto-anchors multi-turn beats (zero teleport)\n- Dual-Channel Head-Locked Lip-Sync: LipSyncBuilder auto-couples to sibling Head with Animate 2022 Classic-Tween interpolation, and PoseRig preserves existing visemes\n- Official Native tl.camera Engine: replaces broken dom.setCamera* with tl.camera.cameraEnabled + setZoom/setRotation/setZDepth/setTint/setColorFilter + layer.setZDepthAtFrame + mandatory readback verification\n- CapabilityProbe upgraded with real tl.camera readback checks & fixed public kp-releases auto-update URL"
 }
