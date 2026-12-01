@@ -1,5 +1,5 @@
 {
-    "version": "0.2.67",
-    "downloadUrl": "https://github.com/kumaranuj102025-web/kp-releases/releases/download/v0.2.67/KP.App_0.2.67.0_x64.msix",
-    "notes": "KP v0.2.67 \u2014 Step 1 Top-1% Animate 2022 Upgrade\n\n- Live EndState Continuity + Auto-Anchor: InspectDocument reports live last-frame position/dx/dy/flipX and PoseRig auto-anchors multi-turn beats (zero teleport)\n- Dual-Channel Head-Locked Lip-Sync: LipSyncBuilder auto-couples to sibling Head with Animate 2022 Classic-Tween interpolation, and PoseRig preserves existing visemes\n- Official Native tl.camera Engine: replaces broken dom.setCamera* with tl.camera.cameraEnabled + setZoom/setRotation/setZDepth/setTint/setColorFilter + layer.setZDepthAtFrame + mandatory readback verification\n- CapabilityProbe upgraded with real tl.camera readback checks & fixed public kp-releases auto-update URL"
+    "version": "0.2.68",
+    "downloadUrl": "https://github.com/kumaranuj102025-web/kp-releases/releases/download/v0.2.68/KP.App_0.2.68.0_x64.msix",
+    "notes": "KP v0.2.68 \u2014 Step 2A (Brain, Stability & Truth QA)\n\n- Dynamic Tool Routing: Domain-scoped tool declarations (Desktop vs Adobe Animate Studio) supporting English, Hinglish & Hindi Devanagari\n- Zero-Extra-Turn 3-Frame Auto-Filmstrip Visual QA: Silently exports & stitches [Start | Mid-Beat | End-Beat] rendered stage frames via WinRT + VerificationGate visual QA guard\n- Chunked Per-Part Rig Import + Atomic Rollback: Automatically batches heavy multi-part SVG rigs (3 parts/batch) so large rigs never time out, with full partial-layer rollback on failure\n- Repeat-Action Stagnation Loop Guard: Blocks identical no-change UI click loops at repeat #3"
 }
