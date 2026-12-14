@@ -1,5 +1,5 @@
 {
-    "version":  "0.2.71",
-    "downloadUrl":  "https://github.com/kumaranuj102025-web/kp-releases/releases/download/v0.2.71/KP.App_0.2.71.0_x64.msix",
-    "notes":  "KP v0.2.71 — Pro Auto-Rig, Strict AnimateQA \u0026 180s Timeout/Retry\n\n- Universal Custom-Rig Auto-Rigging: Works on unprefixed user layers (head, body, pelvis, r_fram, r_palm, l_arm, cbody, rleg, lleg) and locks anatomical joint pivots automatically\n- Strict AnimateQA: Sharper 640px filmstrip panels + explicit checks against detached limbs and off-stage head clipping\n- Slow-Internet Resilience: 180s HttpClient timeout + 3x retry with backoff on timeouts and HTTP 429/5xx"
+    "version":  "0.2.72",
+    "downloadUrl":  "https://github.com/kumaranuj102025-web/kp-releases/releases/download/v0.2.72/KP.App_0.2.72.0_x64.msix",
+    "notes":  "KP v0.2.72 — 7-Pillar Pro Animator \u0026 Resilience Upgrade\n\n- Full-Truth ANIMATE_INSPECT: Sees all layers, element types (shape vs symbol), and parentLayer\n- Deterministic animate_auto_rig: Splits multi-part layers, converts shapes to Graphic Symbols, shifts internal (0,0) to true anatomical joints, and connects native parentLayer\n- Auto-Checkpoint \u0026 Rollback (animate_rollback_checkpoint) + JSFL concurrency lock\n- Multi-Model 503/429/Timeout Router + Clean Task-Scoped Memory"
 }
